@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Lista de Tarefas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+
+        <h1>Lista de Tarefas</h1>
+
+        <div class="form">
+            <input type="text" id="titulo" placeholder="Nome da Tarefa">
+            <input type="text" id="descricao" placeholder="Descrição da Tarefa">
+
+            <select id="prioridade">
+                <option value="Alta">Alta</option>
+                <option value="Média">Média</option>
+                <option value="Baixa">Baixa</option>6
+            </select>
+
+            <br>
+            <button onclick="adicionar()">Adicionar</button>
+            <button onclick="limparCampos()">Limpar Campos</button>
+            <button onclick="limparLista()">Limpar Lista</button>
+        </div>
+
+        <div class="filtros">
+            <label for="filtro">Filtrar:</label>
+            <select id="filtro" onchange="filtrar(this.value)">
+                <option value="todas">Todas</option>
+                <option value="pendente">Pendentes</option>
+                <option value="concluida">Concluídas</option>
+            </select>
+        </div>
+
+        <ul id="lista"></ul>
+    </div>
+    <script src="pag.js"></script>
+</body>
+
+</html>
